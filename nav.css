@@ -1,0 +1,67 @@
+/* ===== 747 top navigation bar: copied from the Angpao Rain page (replica of the live ph.747.live header) ===== */
+.lh{position:sticky;top:0;z-index:60;font-family:"Open Sans",sans-serif;font-size:14px;line-height:1.5715;letter-spacing:0;text-align:left;-webkit-font-smoothing:auto}
+.lh *,.lh *::before,.lh *::after{box-sizing:border-box}
+.lh ul{margin:0;padding:0;list-style:none}
+.lh a{text-decoration:none;outline:none;cursor:pointer;transition:color .3s}
+.lh svg{display:block}
+.lh img{display:block;max-width:100%;height:auto}
+.lh button{font:inherit;cursor:pointer}
+.lh__row{display:flex;align-items:stretch;height:58px;background:linear-gradient(180deg,#192b4a 93%,#d4af37 93%)}
+.lh__col{flex:0 0 auto;display:flex;flex-direction:column;justify-content:center;min-width:0}
+.lh__col--nav,.lh__col--search{display:none}
+
+/* mobile: logo · chat + login */
+.lh__col--logo{flex-basis:25%;max-width:25%;padding:0 20px;align-items:center}
+.lh__logo{display:block;width:100%;max-width:58px}
+.lh__col--acc{flex-basis:66.6667%;max-width:66.6667%}
+.lh__acc{display:flex;flex-wrap:nowrap;justify-content:flex-end;align-items:center;gap:8px}
+.lh__chat{display:inline-flex;align-items:center;justify-content:center;flex-shrink:0;width:36px;height:30px;padding:4px 8px;border-radius:6px;background:rgba(255,255,255,.08);color:#fff;user-select:none;transition:background-color .2s,transform .1s}
+.lh__chat:hover{background:rgba(255,255,255,.2);color:#fff}
+.lh__chat:active{transform:scale(.95)}
+.lh__chat svg{pointer-events:none}
+.lh__login{position:relative;display:inline-flex;align-items:center;justify-content:center;white-space:nowrap;min-width:105px;height:30px;padding:0 10px;border:2px solid #fff;border-radius:4px;background:rgba(255,255,255,0);color:#fff;font:600 12px/26px "Oswald",sans-serif;letter-spacing:1px;text-indent:1px;transition:background .3s ease-out}
+.lh__login:hover{background:#fff;border-color:transparent;color:#009f6d;transition:opacity .3s ease-out}
+.lh__theme{display:none}
+
+/* desktop: logo · nav · chat + login + theme · search */
+@media (min-width:1100px){
+  .lh__row{height:100px}
+  .lh__col--logo{flex-basis:8.3333%;max-width:8.3333%;padding:0 30px}
+  .lh__logo{max-width:60px}
+  .lh__col--nav{display:flex;flex-basis:58.3333%;max-width:58.3333%;padding:0 20px}
+  .lh__col--acc{flex-basis:16.6667%;max-width:16.6667%;padding:0 20px 0 40px}
+  .lh__col--search{display:flex;flex-basis:16.6667%;max-width:16.6667%;padding:0 10px 0 0;align-items:flex-end}
+
+  .lh__nav{width:100%;font-size:14px;font-weight:400;letter-spacing:0;text-transform:uppercase}
+  .lh__nav>ul{display:inline-flex;align-items:flex-start;flex-wrap:wrap;padding:7px 0;font-family:"Oswald",sans-serif;line-height:1}
+  .lh__page{position:relative;margin-right:10px}
+  .lh__item{display:flex;align-items:center}
+  .lh__link{display:block;width:100%;color:#f4f4f4;transition:color .15s cubic-bezier(.4,0,.2,1)}
+  .lh__nav>ul>li:hover a{color:#d4af37}
+  .lh__chev{width:20px;height:16px;flex:none;margin:0 0 0 5px;color:#f4f4f4}
+  .lh__label{position:absolute;left:65%;right:auto;top:-12px;z-index:2;height:12px;padding:0 5px;border-radius:0;background:#ff6262;color:#fff;font-size:8px;font-weight:600;line-height:12px;text-transform:uppercase;white-space:nowrap;cursor:pointer}
+  .lh__sub{display:none;position:absolute;z-index:3;margin-top:0;min-width:max-content;border-radius:4px;background:#f1f1f1;line-height:1.5715}
+  .lh__sub::before{content:"";position:absolute;left:0;right:0;bottom:100%;height:4px}
+  .lh__sub::after{content:"";position:absolute;top:-12px;left:0;right:0;height:20px}
+  .lh__page:hover>.lh__sub,.lh__page:focus-within>.lh__sub{display:flex;flex-direction:column;align-items:left}
+  .lh__sub li{display:block;position:relative;width:max-content;padding:7px 0;color:#202531}
+  .lh__sub a{display:block;width:100%;padding:0 15px;color:#202531;font-size:14px;line-height:normal;text-align:left;white-space:nowrap}
+  .lh__sub a:hover{color:#009f6d!important}
+
+  .lh__acc{flex:1 1 0%}
+  .lh__login{padding:0 8px;background:#009b6e;border-color:transparent;font-size:14px;letter-spacing:0;text-indent:0}
+  .lh__login:hover{background:#d4af37;border-color:transparent;color:#fff}
+  .lh__theme{display:flex;align-items:center;justify-content:space-between;flex:none;position:relative;width:60px;height:32px;margin-left:17px;padding:6px;border:0;border-radius:40px;background:#009c6f;color:#fff;transition:background-color .2s}
+  .lh__theme svg{width:20px;height:20px}
+  .lh__moon{display:none!important}
+  .lh__knob{position:absolute;top:6px;left:calc(100% - 26px);width:20px;height:20px;border-radius:50%;background:#fff;transition:left .3s}
+  .lh__theme[aria-pressed="false"]{background:#2e3b4e;color:#009c6f}
+  .lh__theme[aria-pressed="false"] .lh__sun{display:none!important}
+  .lh__theme[aria-pressed="false"] .lh__moon{display:block!important;margin-left:auto}
+  .lh__theme[aria-pressed="false"] .lh__knob{left:6px}
+
+  .lh__search{display:flex;align-items:center;justify-content:space-between;width:230px;max-width:100%;height:44px;padding:4px 6px;border:1px solid #0a1c3a;border-radius:6px;background:#0a1c3a}
+  .lh__search input{flex:1;min-width:0;height:100%;padding:0 4px;border:0;outline:0;background:none;color:#fff;font:400 14px "Open Sans",sans-serif}
+  .lh__search input::placeholder{color:#8c94a3;opacity:1}
+  .lh__search-ico{display:flex;align-items:center;justify-content:center;width:14px;padding:0;border:0;background:none;color:#009c6f;font-size:16px}
+}
