@@ -121,6 +121,7 @@ html.lenis,html.lenis body{height:auto}
 .when__pill{flex:none;font-size:12px;padding:6px 12px 5px}
 .when .status{margin-top:clamp(28px,6vw,38px);font-size:13px;padding:7px 16px}
 @media (min-width:600px){
+  .cr-games{padding-top:20px}
   .when__range{grid-template-columns:1fr minmax(200px,1.3fr) 1fr;gap:18px}
   .when__mid{flex-direction:row;gap:12px}
   .when__ln{flex:1;width:auto;height:1px;background:linear-gradient(90deg,rgba(255,210,87,0),rgba(255,210,87,.85))}
@@ -184,7 +185,6 @@ html.lenis,html.lenis body{height:auto}
 .step--b,.tile--b{--pc:linear-gradient(160deg,#ff5cb8,#c2187e);--pe:#6b0b47;color:#fff}
 .step--v,.tile--v{--pc:linear-gradient(160deg,#a35cff,#5a17c9);--pe:#2e0a78;color:#fff}
 .s-steps,.s-games,.s-prod,.s-foot{position:relative;padding-top:76px}
-.s-prod{position:relative;padding-top:20px}
 /* ======================= 2. THREE STEPS ======================= */
 .steps{list-style:none;display:grid;gap:18px;margin-top:28px}
 .step{position:relative;isolation:isolate;border-radius:var(--r-xl);padding:20px;min-height:156px;display:flex;flex-direction:column;justify-content:center}
@@ -198,6 +198,7 @@ html.lenis,html.lenis body{height:auto}
 .step__art--char{top:auto;bottom:0;transform:none;max-width:40%;max-height:96%}
 
 /* ======================= 3. QUALIFYING GAMES: endless carousel ======================= */
+.cr-games{padding-top:120px}
 .mqs{display:grid;gap:16px;margin-top:28px}
 .mq{overflow:hidden;-webkit-mask:linear-gradient(90deg,transparent,#000 5%,#000 95%,transparent);mask:linear-gradient(90deg,transparent,#000 5%,#000 95%,transparent);padding-bottom:8px}
 .mq__track{list-style:none;display:flex;width:max-content}
@@ -394,8 +395,12 @@ html.lenis,html.lenis body{height:auto}
   .hero-cta,.cta-btns{display:flex;justify-content:center;flex-wrap:wrap}
   .foot-grid{grid-template-columns:repeat(3,1fr)}
   .gt{width:250px}
+  .s-prod{position:relative;padding-top:20px}
+  .cr-games{padding-top:20px}
 }
 @media (min-width:900px){
+  .s-prod{position:relative;padding-top:20px}
+  .cr-games{padding-top:20px}
   :root{--gut:28px}
   .hero{padding-top:56px;padding-bottom:48px}
   .hero__grid{grid-template-columns:1.05fr 1fr;align-items:center;gap:32px}
