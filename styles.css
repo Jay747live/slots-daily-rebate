@@ -198,7 +198,6 @@ html.lenis,html.lenis body{height:auto}
 .step__art--char{top:auto;bottom:0;transform:none;max-width:40%;max-height:96%}
 
 /* ======================= 3. QUALIFYING GAMES: endless carousel ======================= */
-.cr-games{padding-top:120px !important}
 .mqs{display:grid;gap:16px;margin-top:28px}
 .mq{overflow:hidden;-webkit-mask:linear-gradient(90deg,transparent,#000 5%,#000 95%,transparent);mask:linear-gradient(90deg,transparent,#000 5%,#000 95%,transparent);padding-bottom:8px}
 .mq__track{list-style:none;display:flex;width:max-content}
@@ -396,11 +395,11 @@ html.lenis,html.lenis body{height:auto}
   .foot-grid{grid-template-columns:repeat(3,1fr)}
   .gt{width:250px}
   .s-prod{position:relative;padding-top:20px}
-  .cr-games{padding-top:20px}
+  .cr-games{padding-top:20px !important}
 }
 @media (min-width:900px){
   .s-prod{position:relative;padding-top:20px}
-  .cr-games{padding-top:20px}
+  .cr-games{padding-top:20px !important}
   :root{--gut:28px}
   .hero{padding-top:56px;padding-bottom:48px}
   .hero__grid{grid-template-columns:1.05fr 1fr;align-items:center;gap:32px}
