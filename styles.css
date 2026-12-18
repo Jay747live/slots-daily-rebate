@@ -184,7 +184,7 @@ html.lenis,html.lenis body{height:auto}
 .step--b,.tile--b{--pc:linear-gradient(160deg,#ff5cb8,#c2187e);--pe:#6b0b47;color:#fff}
 .step--v,.tile--v{--pc:linear-gradient(160deg,#a35cff,#5a17c9);--pe:#2e0a78;color:#fff}
 .s-steps,.s-games,.s-prod,.s-foot{position:relative;padding-top:76px}
-
+.s-prod{position:relative;padding-top:20px}
 /* ======================= 2. THREE STEPS ======================= */
 .steps{list-style:none;display:grid;gap:18px;margin-top:28px}
 .step{position:relative;isolation:isolate;border-radius:var(--r-xl);padding:20px;min-height:156px;display:flex;flex-direction:column;justify-content:center}
